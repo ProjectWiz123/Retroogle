@@ -13,18 +13,20 @@
   </header>
   <main class="accounts-main">
     <section class="accounts-promo">
-      <div class="service-icons" aria-hidden="true">◉　▣　◆　▶　✉</div>
+      <div class="service-icons" aria-hidden="true"><img src="assets/accounts-icons-2013.png" alt="" style="max-width:560px;width:100%;height:auto;object-fit:contain"></div>
       <h1>One password. All of Google.</h1>
-      <p>Want to enjoy the best of Google? Just stay signed in. One username is all you need to access the services you use every day.</p>
+      <p>Want to enjoy the best of Google? Just stay signed in. One username and password is all you need to unlock more features from services you use every day, like Gmail, Maps, Google+, and YouTube.</p>
     </section>
     <section class="signin-card">
       <div class="signin-title"><span>Sign in</span><span class="muted-google">Google</span></div>
       <form id="accountsRedirectForm">
         <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="off">
-        <button class="blue-button" type="submit">Continue to Google</button>
-        <p class="signin-note">For your security, sign-in and account creation take place only on Google's official website.</p>
-        <a href="https://accounts.google.com/signup">Create an account</a>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="off" aria-label="Password">
+        <button class="blue-button" type="submit">Sign in</button>
+        <label style="display:inline;font-weight:normal;color:#666;margin-left:12px"><input type="checkbox" checked style="width:auto;height:auto;margin:0 6px 0 0">Stay signed in</label>
+        <p class="signin-note"><a href="https://accounts.google.com/signin/recovery">Can't access your account?</a></p>
       </form>
     </section>
   </main>
