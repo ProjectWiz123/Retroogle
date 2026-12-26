@@ -1,17 +1,10 @@
-# Google 2013 — progetto dimostrativo
+# Google 2013 — interfaccia multilingua
 
-## Avvio
-Apri `index.html` nel browser oppure avvia un server statico locale dalla cartella:
-`python -m http.server 8000`
-poi visita `http://localhost:8000`.
+Lingue disponibili: `/it/`, `/en/`, `/fr/`, `/de/`, `/es/`.
 
-## Pagine
-- `index.html`: homepage in stile 2013.
-- `results.html`: pagina ponte che apre la ricerca reale su Google.
-- `accounts.html`: ricostruzione grafica della pagina storica; non raccoglie password e rimanda al dominio ufficiale Google.
+La root `/` contiene il selettore della lingua. Ogni cartella contiene le pagine localizzate e le risorse necessarie.
 
 ## Ricerca
-Per sicurezza e affidabilità, la ricerca viene eseguita direttamente su `https://www.google.com/search`. Per incorporare risultati dentro una pagina personalizzata serve configurare un servizio/API di ricerca autorizzato (ad esempio Google Programmable Search Engine, se disponibile per il caso d'uso).
+Qualsiasi ricerca dalla home o dalla pagina risultati viene inviata direttamente a Google vero (`google.com/search`) con la query inserita. Il pulsante **Mi sento fortunato** usa la ricerca Google con l'opzione corrispondente. Non servono API key, account o backend. Dopo l'invio, la pagina dei risultati è quella ufficiale di Google, non una replica locale.
 
-## Nota sui materiali
-I due ZIP caricati contengono principalmente pagine e risorse della Wayback Machine. Sono stati estratti alcuni asset storici Google presenti negli archivi; gli screenshot caricati sono stati usati come riferimenti visivi. Le pagine sono una ricostruzione non ufficiale.
+Per GitHub Pages: carica il contenuto dello ZIP nella root del repository e abilita Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
